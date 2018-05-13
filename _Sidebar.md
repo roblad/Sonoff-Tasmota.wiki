@@ -102,3 +102,7 @@
 
 **ESP32**
 - [**ESP32 port**](https://github.com/JacekDob/Sonoff-Tasmota)
+
+**Stefan's**
+
+[**Stefan's**](https://github.com/stefanbode/Sonoff-Tasmota/wiki)
