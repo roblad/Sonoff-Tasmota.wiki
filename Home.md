@@ -60,7 +60,8 @@ See [Community](https://groups.google.com/d/forum/sonoffusers) for forum and add
 
 
 
-Welcome to the wiki of this mod. You will find the related pages here on the right.
+##  STEFAN's 
+This mod includes the following changes:
 
 This mod includes the following changes:
 
